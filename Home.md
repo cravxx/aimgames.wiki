@@ -12,6 +12,7 @@ Big swearing, big emoticons, big memes, big fun.
 - Special text formatting for memes [[goto-list]](https://openuserjs.org/scripts/AIMGamesDaler/Swearify#list-of-memes-)
 - Custom emoticons! Check them out in the "Swearify" section of the Smilie window
 - Fixes and improves upon existing CSS
+- Countable.js integration for use on post boxes
 
 ## Alive
 allan please add script
@@ -35,3 +36,6 @@ Prevents any stray audio clips from automatically playing on AIM games.
 ## Scream
 Hi, I'm Chris Hansen. Why don't you take a seat right over there?
 - Personal shitfuck dickass screamer device. Do not disturb. May cause leakage.
+
+## Ratebot
+- Rates everything on any given page a user-given amount on BEA 
