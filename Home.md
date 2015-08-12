@@ -6,7 +6,7 @@ _Install using_
 **Tampermonkey** for Chrome [Tampermonkey on Chrome Addons](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
 ## Swearify
-Big swearing, big emoticons, big memes, big fun.
+_Big swearing, big emoticons, big memes, big fun._
 - Bypass AIM's swearing filter
 - Green-text sentences and messages with >
 - [Special text formatting for memes](https://github.com/HulaSamsquanch/aimgames/wiki/Swearify#list-of-memes)
@@ -15,22 +15,24 @@ Big swearing, big emoticons, big memes, big fun.
 - Countable.js integration for use on post boxes
 
 ## Alive
-allan please add script
+_allan please add script_
 - Fully written in jQuery
 - An overlay that pretends to accomplish something but really doesn't
 - A "scrolling" notification system. This will come in handy once I implement it right...
 
 ## Awayinator
+_Away I go...or not!_
 - Makes sure you never go AFK in the chat.
 - Allan please add more stuff
 
 ## Charcount
-A library to be used by other scripts in the future.
+_Completely not useless! Promise!_
+- A library to be used by other scripts in the future.
 - Uses Countable.js
 - Displays character count below post box; amount turns red if it's over the limit
 
 ## Myoot
-Prevents any stray audio clips from automatically playing on AIM games.
+_CALL 911 [dubstep noises]_
 - If you open a thread that contains an audio clip set to auto-play, it will mute it and display an alert box of it's URL
 
 ## Ratebot
@@ -39,5 +41,5 @@ _The pinnacle of bad coding!_
 * Probably won't get you banned.
 
 ## Scream
-Hi, I'm Chris Hansen. Why don't you take a seat right over there?
+_Hi, I'm Chris Hansen. Why don't you take a seat right over there?_
 - Personal shitfuck dickass screamer device. Do not disturb. May cause leakage.
