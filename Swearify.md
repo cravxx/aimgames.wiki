@@ -7,8 +7,8 @@
 * minty _becomes_ ![](http://i60.tinypic.com/2hzkc5y.png) **MINTY**
 * that escalated _becomes_ THAT ESCALATED
 * :lenny: _becomes_ ( ͡° ͜ʖ ͡°)
-* :raise: _becomes_ ヽ༼ຈل͜ຈ༽ﾉ raise your dongers ヽ༼ຈل͜ຈ༽ﾉ
-* :hamster: _becomes_ (•ω•)
+* :raise: _becomes_ ヽ༼ຈل͜ຈ༽ﾉ rais​e you​r dongers ヽ༼ຈل͜ຈ༽ﾉ
+* :​hamster​: _becomes_ (•ω•)
 * :geggs: _becomes_ **GREEN EGGS** _And_ **_*THOUGHTS OF SUICIDE*_** ( ͡° ʖ̯ ͡°)
 * :rekt: _becomes_ **[X] REKT [ ] NOT REKT**
 * :danked: _becomes_ **(USER WAS BANNED FOR THIS DANK)**
