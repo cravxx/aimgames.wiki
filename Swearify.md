@@ -4,7 +4,7 @@
 * cantstopthehawk _becomes_ _**C A N T S T O P T H E H A W K**_
 * donger _becomes_ **DONGER**
 * gottagofast _becomes_ _Gotta Go Fast !!!_
-* minty _becomes_ ![](http://i60.tinypic.com/2hzkc5y.png)** MINTY**
+* minty _becomes_ ![](http://i60.tinypic.com/2hzkc5y.png) **MINTY**
 * that escalated _becomes_ THAT ESCALATED
 * :lenny: _becomes_ ( ͡° ͜ʖ ͡°)
 * :raise: _becomes_ ヽ༼ຈل͜ຈ༽ﾉ raise your dongers ヽ༼ຈل͜ຈ༽ﾉ
