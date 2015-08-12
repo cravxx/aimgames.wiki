@@ -35,13 +35,3 @@ Prevents any stray audio clips from automatically playing on AIM games.
 ## Scream
 Hi, I'm Chris Hansen. Why don't you take a seat right over there?
 - Personal shitfuck dickass screamer device. Do not disturb. May cause leakage.
-
-
-
-## Myoot Features:
-
-
-## Alive Features:
-
-
-## Charcount Features:
