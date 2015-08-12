@@ -5,6 +5,10 @@ _Install using_
 
 **Tampermonkey** for Chrome [Tampermonkey on Chrome Addons](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
+## Swearify
+Big swearing, big emoticons, big memes, big fun.
+To be revised.
+
 ## Alive
 allan please add script
 
