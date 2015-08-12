@@ -33,9 +33,11 @@ A library to be used by other scripts in the future.
 Prevents any stray audio clips from automatically playing on AIM games.
 - If you open a thread that contains an audio clip set to auto-play, it will mute it and display an alert box of it's URL
 
+## Ratebot
+_The pinnacle of bad coding!_
+* Rate an album on [BEA](http://www.besteveralbums.com/) along with all its tracks.
+* Probably won't get you banned.
+
 ## Scream
 Hi, I'm Chris Hansen. Why don't you take a seat right over there?
 - Personal shitfuck dickass screamer device. Do not disturb. May cause leakage.
-
-## Ratebot
-- Rates everything on any given page a user-given amount on BEA 
