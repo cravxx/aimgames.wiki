@@ -1,4 +1,7 @@
 # Scripts for AIM Games
+
+https://hulasamsquanch.github.io/aimgames/
+
 _Install using_ 
 
 **Greasemonkey** for Firefox [Greasemonkey on Firefox Addons](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/)
