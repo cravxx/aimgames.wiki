@@ -17,6 +17,12 @@ _Big swearing, big emoticons, big memes, big fun._
 - Fixes and improves upon existing CSS
 - Countable.js integration for use on post boxes
 
+## Account Assist
+_NEVER TRUST THE CLIENT_
+* Removed character limit on usernames.
+* Option to autofill all fields except username.
+* Option to create randomized trial account.
+
 ## Alive
 _allan please add script_
 - Fully written in jQuery
@@ -28,11 +34,22 @@ _Away I go...or not!_
 - Makes sure you never go AFK in the chat.
 - Allan please add more stuff
 
+## Chameleon
+_Be the most pretentious fucker on the AIM chat!_
+- Automagic color changing tricks.
+- Available in 3 flavours: Regular, random and vampire.
+
 ## Charcount
 _Completely not useless! Promise!_
 - A library to be used by other scripts in the future.
 - Uses Countable.js
 - Displays character count below post box; amount turns red if it's over the limit
+
+## Chatbox++
+_The meanest script in the state of AIM!_
+- Is a script designed to provide 'universal' (and mostly visual) enhancements for the Chatbox.
+- Manual refresh button
+- Ribbon that pops up whenever there is a new message
 
 ## Myoot
 _CALL 911 [dubstep noises]_
