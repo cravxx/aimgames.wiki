@@ -56,6 +56,10 @@ _The meanest script in the state of AIM!_
 - Manual refresh button
 - Ribbon that pops up whenever there is a new message
 
+## Classic AIM
+_hello 2009 my old friend_
+- Makes the forum get its OG look again
+
 ## Image Reuploader
 _Quickly get an image ready for use in the chatbox!_
 - Context menu integration
@@ -70,6 +74,10 @@ _Say my name._
 ## Instant ISIS
 _ALLAHU AKBAR_
 - سأبجدهوزحطيك
+
+## Mango
+_Because nothing is fun without a mango_
+- What
 
 ## Myoot
 _CALL 911 [dubstep noises]_
