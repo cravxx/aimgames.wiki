@@ -55,6 +55,9 @@ _The meanest script in the state of AIM!_
 - Is a script designed to provide 'universal' (and mostly visual) enhancements for the Chatbox.
 - Manual refresh button
 - Ribbon that pops up whenever there is a new message
+- Basic spam filter
+- Message timestamps on the right of the screen
+- "Doubles" system
 
 ## Classic AIM
 _hello 2009 my old friend_
