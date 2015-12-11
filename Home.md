@@ -1,20 +1,17 @@
 # Scripts for AIM Games
-
 https://hulasamsquanch.github.io/aimgames/
 
-_Install using..._ 
-
-**Greasemonkey** for Firefox [Greasemonkey on Firefox Addons](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/)
-
+_Install using..._  
+**Greasemonkey** for Firefox [Greasemonkey on Firefox Addons](https://addons.mozilla.org/en-Us/firefox/addon/greasemonkey/)  
 **Tampermonkey** for Chrome [Tampermonkey on Chrome Addons](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
 
 ## Swearify
 _Big swearing, big emoticons, big memes, big fun._
 - Bypass AIM's swearing filter
-- Green-text sentences and messages with >
-- Red-text sentences and messages with < at the end of the message
-- [Special text formatting for memes](https://github.com/HulaSamsquanch/aimgames/wiki/Swearify#list-of-memes-outdated)
-- [Loads of custom emoticons!](https://github.com/HulaSamsquanch/aimgames/wiki/Swearify#list-of-emoticons) Check them out in the "Swearify" sections of the Smilie window
+- Green-text sentences and messages with `>`
+- Red-text sentences and messages with `<` at the end of the message
+- [Special text formatting for memes](Swearify#list-of-memes-outdated)
+- [Loads of custom emoticons!](Swearify#list-of-emoticons) Check them out in the "Swearify" sections of the Smilie window
 - Fixes and improves upon existing CSS
 - Countable.js integration for use on post boxes
 - Rainbow color and random color messages
