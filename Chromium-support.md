@@ -1,0 +1,1 @@
+Currently, most of the scripts do not work with Chromium-based browsers. This is likely due to the (non-standard) use of `innerHTML`. Want to fix it? Drop us a pull request!
