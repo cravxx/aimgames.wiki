@@ -1,7 +1,6 @@
 ### List of emoticons
-We're not gonna tell you what are the commands for these, that would be stupid. Use the emoticons window.
+There are 706 emoticons available (not counting Twitch emoticons), which can be seen <a href="https://github.com/HulaSamsquanch/aimgames/wiki/Swearify:-List-of-emoticons">here</a>.
 
-744 emotes as of this page's last edit date
 ### List of memes (outdated)
 * sombre _becomes_ **S O M B R E**
 * the doors _becomes_ _the doors_ 
